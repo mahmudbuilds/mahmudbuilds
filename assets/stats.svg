@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 232" width="920" height="232">
+  <defs>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+    <pattern id="barHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#2a2a2a"/>
+      <rect width="3.2" height="6" fill="#d4d4d4"/>
+    </pattern>
+    <pattern id="barDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="#262626"/>
+      <circle cx="2.5" cy="2.5" r="1.4" fill="#c8c8c8"/>
+    </pattern>
+    <pattern id="barGrid" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#1a1a1a"/>
+      <rect x="0" y="0" width="2" height="2" fill="#9a9a9a"/>
+      <rect x="2" y="2" width="2" height="2" fill="#9a9a9a"/>
+    </pattern>
+    <pattern id="barSparse" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#181818"/>
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#888888"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="232" rx="10" fill="#000000" stroke="#2c2c2c" stroke-width="1"/>
+  <path d="M1 18 V1 H18 M902 1 H919 V18 M1 214 V231 H18 M902 231 H919 V214" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+
+  <text x="34" y="30" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.06em">GitHub stats</text>
+  <text x="478" y="30" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.06em">Top languages</text>
+  <line x1="34" y1="44" x2="886" y2="44" stroke="#222222" stroke-width="1"/>
+  <line x1="448" y1="54" x2="448" y2="210" stroke="#1f1f1f" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <text x="34" y="88" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="-0.02em">416</text><text x="34" y="106" fill="#7a7a7a" font-size="10">Commits (365d)</text><text x="184" y="88" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="-0.02em">22</text><text x="184" y="106" fill="#7a7a7a" font-size="10">Pull requests</text><text x="334" y="88" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="-0.02em">4</text><text x="334" y="106" fill="#7a7a7a" font-size="10">Stars</text><text x="34" y="160" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="-0.02em">28</text><text x="34" y="178" fill="#7a7a7a" font-size="10">Public repos</text><text x="184" y="160" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="-0.02em">103</text><text x="184" y="178" fill="#7a7a7a" font-size="10">Active days</text><text x="334" y="160" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="-0.02em">461</text><text x="334" y="178" fill="#7a7a7a" font-size="10">Contributions</text>
+  <text x="478" y="74" fill="#e5e5e5" font-size="11" font-weight="700">JavaScript</text><text x="876" y="74" fill="#9a9a9a" font-size="10.5" text-anchor="end">44.4%</text><rect x="478" y="80" width="398" height="8" rx="1.5" fill="#101010" stroke="#282828" stroke-width="0.7"/><rect x="478" y="80" width="177" height="8" rx="1.5" fill="#ffffff"/><text x="478" y="102" fill="#e5e5e5" font-size="11" font-weight="700">TypeScript</text><text x="876" y="102" fill="#9a9a9a" font-size="10.5" text-anchor="end">26.9%</text><rect x="478" y="108" width="398" height="8" rx="1.5" fill="#101010" stroke="#282828" stroke-width="0.7"/><rect x="478" y="108" width="107" height="8" rx="1.5" fill="url(#barHatch)"/><text x="478" y="130" fill="#e5e5e5" font-size="11" font-weight="700">HTML</text><text x="876" y="130" fill="#9a9a9a" font-size="10.5" text-anchor="end">18.1%</text><rect x="478" y="136" width="398" height="8" rx="1.5" fill="#101010" stroke="#282828" stroke-width="0.7"/><rect x="478" y="136" width="72" height="8" rx="1.5" fill="url(#barDots)"/><text x="478" y="158" fill="#e5e5e5" font-size="11" font-weight="700">CSS</text><text x="876" y="158" fill="#9a9a9a" font-size="10.5" text-anchor="end">9.2%</text><rect x="478" y="164" width="398" height="8" rx="1.5" fill="#101010" stroke="#282828" stroke-width="0.7"/><rect x="478" y="164" width="37" height="8" rx="1.5" fill="url(#barGrid)"/><text x="478" y="186" fill="#e5e5e5" font-size="11" font-weight="700">Python</text><text x="876" y="186" fill="#9a9a9a" font-size="10.5" text-anchor="end">1.4%</text><rect x="478" y="192" width="398" height="8" rx="1.5" fill="#101010" stroke="#282828" stroke-width="0.7"/><rect x="478" y="192" width="6" height="8" rx="1.5" fill="url(#barSparse)"/>
+</svg>
