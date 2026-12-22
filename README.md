@@ -1,24 +1,70 @@
-# 💫 About Me:
-I'm Mahmud Tella, a full-stack software engineer based in Nigeria. I like staying close to the whole product, from the database schema to what happens when someone taps a button. Software gets judged twice: once in the first five seconds when you open it, and again when traffic spikes or someone does something unexpected. Most of the work I enjoy is making sure both moments hold up.<br><br>I mostly work with TypeScript, React, Next.js, Python, Django, PostgreSQL, and Convex, and I spend a lot of time thinking about how to keep code clear long after the first deploy. I work remotely across time zones and I'm open to full-time software engineering roles with teams that care about building reliable software and keeping it simple.
+<p align="center">
+  <a href="https://mahmudtella.vercel.app">
+    <img src="https://mahmudtella.vercel.app/og-image.png" alt="Mahmud Tella — Full-Stack Software Engineer" width="100%" />
+  </a>
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Bricolage+Grotesque&weight=600&size=20&pause=1600&color=FFC21A&background=0B0B0A&center=true&vCenter=true&width=680&height=42&lines=Full-Stack+Software+Engineer;From+database+schema+to+the+last+pixel;Working+remotely+from+Nigeria+%C2%B7+Open+to+full-time+roles" alt="Full-Stack Software Engineer" />
+</p>
 
-## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mahmudbuilds) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahxgithub@gmail.com) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=plastic&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=plastic&logo=bun&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=plastic&logo=pnpm&logoColor=f69220) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=plastic&logo=remix&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=plastic&logo=tauri&logoColor=%23FFFFFF) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=plastic&logo=Prisma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=plastic&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=plastic&logo=gimp&logoColor=FFFFFF) ![Framer](https://img.shields.io/badge/Framer-black?style=plastic&logo=framer&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=plastic&logo=playwright&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=plastic&logo=vitest&logoColor=FCC72B) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=plastic&logo=jest&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mahmudbuilds&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=mahmudbuilds&theme=gruvbox&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mahmudbuilds&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mahmudbuilds&theme=gruvbox&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://mahmudtella.vercel.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-ffc21a?style=for-the-badge&logo=vercel&logoColor=14110a" alt="Portfolio" />
+  </a>
+  <a href="https://x.com/mahmudbuilds">
+    <img src="https://img.shields.io/badge/X-131311?style=for-the-badge&logo=x&logoColor=f2f0ea" alt="X / Twitter" />
+  </a>
+  <a href="mailto:mahxgithub@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-131311?style=for-the-badge&logo=gmail&logoColor=ffc21a" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=mahmudbuilds&label=VIEWS&color=ffc21a&labelColor=131311&style=for-the-badge" alt="Profile views" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=mahmudbuilds&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```ts
+const mahmud = {
+  role: "Full-Stack Software Engineer",
+  location: "Nigeria · Remote worldwide",
+  stack: {
+    languages: ["TypeScript", "JavaScript", "Python", "Rust"],
+    frontend:  ["React", "Next.js", "Remix", "React Router", "Tailwind CSS", "Vite", "Framer", "Tauri"],
+    backend:   ["Node.js", "Bun", "Django", "Convex", "JWT"],
+    data:      ["PostgreSQL", "Prisma", "SQLite", "Supabase", "Firebase", "NumPy", "Pandas"],
+    testing:   ["Playwright", "Vitest", "Jest"],
+    tooling:   ["Git", "GitHub Actions", "Vercel", "Netlify", "Render", "Figma"],
+  },
+  openTo: ["full-time roles", "collaboration"],
+};
+```
+
+I'm Mahmud Tella, a full-stack software engineer based in Nigeria. I like staying close to the whole product, from the database schema to what happens when someone taps a button. Software gets judged twice: once in the first five seconds when you open it, and again when traffic spikes or someone does something unexpected. Most of the work I enjoy is making sure both moments hold up.
+
+I mostly work with TypeScript, React, Next.js, Python, Django, PostgreSQL, and Convex, and I spend a lot of time thinking about how to keep code clear long after the first deploy. I work remotely across time zones and I'm open to full-time software engineering roles with teams that care about building reliable software and keeping it simple.
+
+<br />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-131311?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-131311?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-131311?style=for-the-badge&logo=next.js&logoColor=f2f0ea" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-131311?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Python-131311?style=for-the-badge&logo=python&logoColor=ffc21a" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-131311?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django" />
+  <img src="https://img.shields.io/badge/PostgreSQL-131311?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Node.js-131311?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Rust-131311?style=for-the-badge&logo=rust&logoColor=f2f0ea" alt="Rust" />
+  <img src="https://img.shields.io/badge/Git-131311?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mahmudbuilds&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0b0a&title_color=ffc21a&text_color=c4c1b8&icon_color=ffc21a&border_color=24231f" alt="Mahmud's GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmudbuilds&layout=compact&bg_color=0b0b0a&title_color=ffc21a&text_color=c4c1b8&border_color=24231f" alt="Top languages" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mahmudbuilds&background=0B0B0A&border=24231F&stroke=24231F&ring=FFC21A&fire=FFC21A&currStreakNum=F2F0EA&sideNums=F2F0EA&currStreakLabel=FFC21A&sideLabels=9A978E&dates=9A978E" alt="GitHub streak" width="62%" />
+</p>
