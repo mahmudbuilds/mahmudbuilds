@@ -197,12 +197,12 @@ def build_contributions_svg(user):
     week_groups = []
     week_totals = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in weeks]
     max_week = max(week_totals, default=1) or 1
-    peak_halos = []
     col_delay_rules = []
 
     for wi, w in enumerate(weeks):
         delay_ms = wi * 18
         col_delay_rules.append(f".w{wi}{{animation-delay:{delay_ms}ms}}")
+        col_halos = []
         col_rects = []
         for di, d in enumerate(w["contributionDays"]):
             cnt = d["contributionCount"]
@@ -216,7 +216,7 @@ def build_contributions_svg(user):
                 cls_parts.append(f"hi p{(wi + di) % 4}")
             elif lv == 4:
                 cls_parts.append(f"pk p{(wi + di) % 3}")
-                peak_halos.append(
+                col_halos.append(
                     f'<rect class="pk-halo p{(wi + di) % 3}" x="{x - 1}" y="{y - 1}" width="{cell + 2}" height="{cell + 2}" rx="3" fill="#ffffff" filter="url(#peakGlow)"/>'
                 )
 
@@ -246,7 +246,7 @@ def build_contributions_svg(user):
                 f'<title>Week total: {wt} contribution{"s" if wt != 1 else ""}</title></rect>'
             )
 
-        week_groups.append(f'<g class="col w{wi}">{"".join(col_rects)}</g>{bar_el}')
+        week_groups.append(f'<g class="col w{wi}">{"".join(col_halos)}{"".join(col_rects)}</g>{bar_el}')
 
     # Subtle orbital target reticle around the single highest contribution day
     max_reticle = ""
@@ -258,13 +258,14 @@ def build_contributions_svg(user):
         x1, y1 = mx + cell + 2.5, my + cell + 2.5
         tick = 4.0
         max_reticle = (
+            f'<g class="col w{mwi}">'
             f'<path class="max-reticle" d="'
             f'M{x0:.1f} {y0 + tick:.1f} V{y0:.1f} H{x0 + tick:.1f} '
             f'M{x1 - tick:.1f} {y0:.1f} H{x1:.1f} V{y0 + tick:.1f} '
             f'M{x0:.1f} {y1 - tick:.1f} V{y1:.1f} H{x0 + tick:.1f} '
             f'M{x1 - tick:.1f} {y1:.1f} H{x1:.1f} V{y1 - tick:.1f}" '
             f'fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="square">'
-            f'<title>Peak day ({mdate}): {max_day} contributions</title></path>'
+            f'<title>Peak day ({mdate}): {max_day} contributions</title></path></g>'
         )
 
     day_labels = [
@@ -478,9 +479,6 @@ def build_contributions_svg(user):
   <!-- Axes -->
   {''.join(month_labels)}
   {''.join(day_labels)}
-
-  <!-- Peak starlight halos behind matrix -->
-  <g>{''.join(peak_halos)}</g>
 
   <!-- 53x7 Contribution matrix + aligned weekly volume sparkbars -->
   {''.join(week_groups)}
