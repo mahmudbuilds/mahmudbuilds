@@ -287,8 +287,8 @@ def build_contributions_svg(user):
         (3, "HIGH", fmt_range(t2 + 1, t3)),
         (4, "PEAK", f"{t3 + 1}+"),
     ]
-    leg_start_x = 556
-    leg_col_w = 72
+    leg_start_x = 564
+    leg_col_w = 73
     leg_y = divider_y + 22
     legend_els = []
     for i, (lv, name, rng_txt) in enumerate(legend_items):
@@ -452,9 +452,9 @@ def build_contributions_svg(user):
     <!-- Scanner beam trailing gradient -->
     <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="96%" stop-color="#ffffff" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="62%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="94%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.62"/>
     </linearGradient>
 
     <clipPath id="gridClip">
@@ -473,7 +473,7 @@ def build_contributions_svg(user):
   <circle class="beacon-ring" cx="{pad_x + 4}" cy="25" r="3" fill="none" stroke="#ffffff" stroke-width="1"/>
   <circle cx="{pad_x + 4}" cy="25" r="2.6" fill="#ffffff"/>
   <text x="{pad_x + 16}" y="29" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.08em">CONTRIBUTIONS</text>
-  <text x="{pad_x + 136}" y="29" fill="#8f8f8f" font-size="11" font-weight="500" letter-spacing="0.06em">· LAST 365 DAYS</text>
+  <text x="{pad_x + 140}" y="29" fill="#8f8f8f" font-size="11" font-weight="500" letter-spacing="0.06em">· LAST 365 DAYS</text>
   <text x="{W - pad_x}" y="29" fill="#9a9a9a" font-size="10" text-anchor="end">SYNCED {updated}</text>
   <line x1="{pad_x}" y1="45" x2="{W - pad_x}" y2="45" stroke="#222222" stroke-width="1"/>
 
@@ -491,8 +491,9 @@ def build_contributions_svg(user):
   <g clip-path="url(#gridClip)">
     <g class="scan-beam">
       <rect x="{grid_x - 68}" y="{grid_y - 2}" width="66" height="{bar_base_y - grid_y + 4}" fill="url(#scanGrad)"/>
-      <line x1="{grid_x - 2}" y1="{grid_y - 2}" x2="{grid_x - 2}" y2="{bar_base_y + 2}" stroke="#ffffff" stroke-width="1.1" opacity="0.7"/>
-      <polygon points="{grid_x - 2},{grid_y - 3} {grid_x - 5},{grid_y - 3} {grid_x - 2},{grid_y}" fill="#ffffff" opacity="0.85"/>
+      <line x1="{grid_x - 2}" y1="{grid_y - 1}" x2="{grid_x - 2}" y2="{bar_base_y + 1}" stroke="#ffffff" stroke-width="1.1" opacity="0.72"/>
+      <rect x="{grid_x - 3.5}" y="{grid_y - 2.5}" width="3" height="2" fill="#ffffff" opacity="0.9"/>
+      <rect x="{grid_x - 3.5}" y="{bar_base_y + 0.5}" width="3" height="2" fill="#ffffff" opacity="0.9"/>
     </g>
   </g>
 
@@ -503,7 +504,7 @@ def build_contributions_svg(user):
   {''.join(stat_els)}
 
   <!-- Dashed separator echoing stats.svg -->
-  <line x1="534" y1="{divider_y + 14}" x2="534" y2="{H - 16}" stroke="#222222" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="542" y1="{divider_y + 14}" x2="542" y2="{H - 16}" stroke="#222222" stroke-width="1" stroke-dasharray="3 3"/>
 
   <!-- High-contrast 5-tier intensity legend with dynamic thresholds -->
   {''.join(legend_els)}
