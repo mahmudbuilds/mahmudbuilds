@@ -1,6 +1,7 @@
 """Generate pure black-and-white halftone/dithered GitHub stats & commit matrix SVGs."""
 import datetime
 import json
+import math
 import os
 import subprocess
 import urllib.request
@@ -231,16 +232,16 @@ def build_contributions_svg(user):
         if wt == 0:
             bar_el = f'<rect x="{bx}" y="{bar_base_y - 1.5}" width="{cell}" height="1.5" rx="0.75" fill="#181818"/>'
         else:
-            ratio = wt / max_week
-            bh = max(3.0, round(ratio * bar_max_h, 1))
-            if ratio >= 0.65:
+            ratio = math.sqrt(wt / max_week)
+            bh = max(2.5, round(ratio * bar_max_h, 1))
+            if ratio >= 0.78:
                 bfill = "#ffffff"
-            elif ratio >= 0.35:
-                bfill = "#b8b8b8"
-            elif ratio >= 0.15:
-                bfill = "#737373"
+            elif ratio >= 0.54:
+                bfill = "#c2c2c2"
+            elif ratio >= 0.34:
+                bfill = "#7e7e7e"
             else:
-                bfill = "#464646"
+                bfill = "#4d4d4d"
             bar_el = (
                 f'<rect class="wbar w{wi}" x="{bx}" y="{bar_base_y - bh:.1f}" width="{cell}" height="{bh:.1f}" rx="1.2" fill="{bfill}">'
                 f'<title>Week total: {wt} contribution{"s" if wt != 1 else ""}</title></rect>'
